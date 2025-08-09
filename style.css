@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+    background-image: url(./4k_beautiful_nature_by_skullbreaker000_deg01bj-fullview.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+#matn{
+    color: red;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#inp{
+    outline: none;
+    height: 30px;
+    border-radius: 15px;
+    border:1px solid black;
+}
+
+#btn{
+    height: 30px;
+    border-radius: 15px;
+    border:none;
+    background-color: rgb(51, 10, 126);
+    color: white;
+}
+#card{
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+    background-color: rgba(0, 0, 0, 0.8);
+    width: 400px;
+    height: 300px;
+    border-radius: 15px;
+    text-align: center;
+}
